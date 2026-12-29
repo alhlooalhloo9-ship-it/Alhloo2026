@@ -3,14 +3,14 @@
   "sourceKey": "lirtna",
   "city": "Idlib",
   "rateDate": "2026-12-29",
-  "updatedAt": "2026-12-29T00:01:27.333Z",
+  "updatedAt": "2026-12-29T13:14:16.149Z",
   "pricingMethod": "USD sell price divided by TRY buy price",
   "usdSellSyp": 142.5,
-  "usdBuySyp": 141.5,
+  "usdBuySyp": 141.75,
   "trySellSyp": 2.76,
-  "tryBuySyp": 2.72,
+  "tryBuySyp": 2.73,
   "sypRate": 142.5,
-  "tryRate": 52.38,
+  "tryRate": 52.19,
   "sourceUrls": [
     "https://lirtna.com/currency/us-dollar/idlib",
     "https://lirtna.com/currency/turkish-lira"
